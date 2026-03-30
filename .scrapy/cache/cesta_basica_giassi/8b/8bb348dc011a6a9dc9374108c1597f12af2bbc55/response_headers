@@ -1,0 +1,25 @@
+Content-Type: text/html; charset=utf-8
+Date: Sun, 29 Mar 2026 22:57:28 GMT
+X-Vtex-Cache-Server: ip-10-203-75-214.ec2.internal
+X-Vtex-Cache-Time: 0.000
+Server: nginx
+Cache-Control: public, max-age=628, stale-while-revalidate=1200, stale-if-error=3600
+Content-Encoding: gzip
+X-Vtex-Janus-Router-Backend-App: io-production-vstore-group-1-1c-r3n
+X-Router-Cache: MISS
+X-Frame-Options: SAMEORIGIN
+X-Vtex-Etag-Control: public, max-age=628
+X-Vtex-Router-Elapsed-Time: 00:00:01.2062442
+X-Request-Id: 4432fb85cecd47598f4cbb7e9473bb37
+X-Vtex-Router-Version: 9.17.22
+X-Vtex-Backend-Elapsed-Time: 00:00:01.2040507
+X-Vtex-Io-Cluster-Id: prod-dj-iostore-eks-use1c-r3n
+X-Vtex-Cache-Status: STALE
+X-Powered-By-Vtex-Cache: 2.6.1
+Etag: "B9FE1426C70A8E179A0FE968D14E326D"
+Vary: accept-encoding
+X-Cache: Hit from cloudfront
+Via: 1.1 3943ad1f3ee548d71c5f9ed45fcc3c62.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: GRU3-P13
+X-Amz-Cf-Id: -0ygmdHO1UbyRLtxbxGmCtkpkywfUbWl9PFipy_ioPjXzDUWAJhpVw==
+Age: 674

@@ -1,0 +1,114 @@
+[
+{
+    "nome": "Arroz Branco Tipo 1 Giassi Pacote 5kg - giassi - Giassi Supermercados",
+    "referencia": "4000250",
+    "categoria": "Mercearia > Alimentos Básicos > Arroz > Vendas online",
+    "embalagem": "5 kg",
+    "preco": null,
+    "url": "https://www.giassi.com.br/arroz_branco_tipo_1_giassi_pacote_5kg_4000250/p"
+},
+{
+    "nome": "Arroz Branco Tipo 1 Tio Urbano Seleção Especial Pacote 5kg - giassi - Giassi Supermercados",
+    "referencia": "9810951",
+    "categoria": "Mercearia > Alimentos Básicos > Arroz > Vendas online",
+    "embalagem": "5 kg",
+    "preco": 21.46,
+    "url": "https://www.giassi.com.br/arroz_branco_tipo_1_tio_urbano_selecao_especial_pacote_5kg_9810951/p"
+},
+{
+    "nome": "Feijão Preto Tipo 1 Giassi Pacote 1kg - giassi - Giassi Supermercados",
+    "referencia": "161527",
+    "categoria": "Mercearia > Alimentos Básicos > Feijão > Vendas online",
+    "embalagem": "1 kg",
+    "preco": 5.48,
+    "url": "https://www.giassi.com.br/feijao_preto_tipo_1_giassi_pacote_1kg_161527/p"
+},
+{
+    "nome": "Feijão Vermelho Tipo 1 Caldo Bom Ouro Pacote 1kg - giassi - Giassi Supermercados",
+    "referencia": "2624800",
+    "categoria": "Mercearia > Alimentos Básicos > Feijão > Vendas online",
+    "embalagem": "1 kg",
+    "preco": 13.68,
+    "url": "https://www.giassi.com.br/feijao_vermelho_tipo_1_caldo_bom_ouro_pacote_1kg_2624800/p"
+},
+{
+    "nome": "Óleo de Soja Tipo 1 Coamo Garrafa 900ml - giassi - Giassi Supermercados",
+    "referencia": "808598",
+    "categoria": "Mercearia > Alimentos Básicos > Óleos > Vendas online",
+    "embalagem": "900 ml",
+    "preco": 6.98,
+    "url": "https://www.giassi.com.br/oleo_de_soja_tipo_1_coamo_garrafa_900ml_808598/p"
+},
+{
+    "nome": "Óleo de Soja Tipo1 Soya Garrafa 900ml - giassi - Giassi Supermercados",
+    "referencia": "3348717",
+    "categoria": "Mercearia > Alimentos Básicos > Óleos > Vendas online",
+    "embalagem": "900 ml",
+    "preco": 7.98,
+    "url": "https://www.giassi.com.br/oleo_de_soja_tipo1_soya_garrafa_900ml_3348717/p"
+},
+{
+    "nome": "Açúcar Refinado Duçula Especial Pacote 1kg - giassi - Giassi Supermercados",
+    "referencia": "120677",
+    "categoria": "Mercearia > Açúcar > Refinado > Vendas online",
+    "embalagem": "1 kg",
+    "preco": 3.48,
+    "url": "https://www.giassi.com.br/acucar_refinado_ducula_especial_pacote_1kg_120677/p"
+},
+{
+    "nome": "Açúcar de Coco Qualicoco Vidro 280g - giassi - Giassi Supermercados",
+    "referencia": "643998",
+    "categoria": "Mercearia > Açúcar > Vendas online > Ouvidoria",
+    "embalagem": "280 g",
+    "preco": 32.68,
+    "url": "https://www.giassi.com.br/acucar_de_coco_qualicoco_vidro_280g_643998/p"
+},
+{
+    "nome": "Café Torrado e Moído a Vácuo Tradicional Caboclo Pacote 500g - giassi - Giassi Supermercados",
+    "referencia": "5684650",
+    "categoria": "Mercearia > Matinal > Cafés > Vendas online",
+    "embalagem": "500 g",
+    "preco": 24.98,
+    "url": "https://www.giassi.com.br/cafe_torrado_e_moido_a_vacuo_tradicional_caboclo_pacote_500g_5684650/p"
+},
+{
+    "nome": "Café Torrado em Grãos Espresso Forza L´or Gourmet Pacote 500g - giassi - Giassi Supermercados",
+    "referencia": "798681",
+    "categoria": "Mercearia > Matinal > Cafés > Vendas online",
+    "embalagem": "500 g",
+    "preco": null,
+    "url": "https://www.giassi.com.br/cafe_torrado_em_graos_espresso_forza_lor_gourmet_pacote_500g_798681/p"
+},
+{
+    "nome": "Macarrão de Sêmola Espaguete Isabela Pacote 1kg - giassi - Giassi Supermercados",
+    "referencia": "1712063",
+    "categoria": "Mercearia > Massas > Massas Secas > Vendas online",
+    "embalagem": "1 kg",
+    "preco": null,
+    "url": "https://www.giassi.com.br/macarrao_de_semola_espaguete_isabela_pacote_1kg_1712063/p"
+},
+{
+    "nome": "Farinha de Milho Flocão Sinhá Pacote 500g - giassi - Giassi Supermercados",
+    "referencia": "431028",
+    "categoria": "Mercearia > Alimentos Básicos > Farináceos > Vendas online",
+    "embalagem": "500 g",
+    "preco": 2.28,
+    "url": "https://www.giassi.com.br/farinha_de_milho_flocao_sinha_pacote_500g_431028/p"
+},
+{
+    "nome": "Giassi Supermercados",
+    "referencia": null,
+    "categoria": "Vendas online > Ouvidoria",
+    "embalagem": null,
+    "preco": null,
+    "url": "https://www.giassi.com.br/farinha_de_milho_amarela_yoki_pacote_500g_3393186/phttps://www.giassi.com.br/sal_refinado_tradicional_zizo_pacote_1kg_5131480/p"
+},
+{
+    "nome": "Sal Rosa do Himalaia Fino Integral Smart Pouch 1kg - giassi - Giassi Supermercados",
+    "referencia": "726702",
+    "categoria": "Mercearia > Temperos > Sal > Vendas online",
+    "embalagem": "1 kg",
+    "preco": 26.97,
+    "url": "https://www.giassi.com.br/sal_rosa_do_himalaia_fino_integral_smart_pouch_1kg_726702/p"
+}
+]
